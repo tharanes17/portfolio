@@ -93,7 +93,7 @@ describe('Home Page Component', () => {
 
   it('renders the experience text', () => {
     renderWithRouter(<Home />);
-    expect(screen.getByText(/With over 30 years of experience/)).toBeInTheDocument();
+    expect(screen.getByText(/With over 6 years of experience/)).toBeInTheDocument();
   });
 
   it('has correct CSS classes for hero section', () => {
